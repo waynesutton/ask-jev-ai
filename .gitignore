@@ -9,3 +9,7 @@ dist
 # Handoff notes that name deployments or walk through credential screens
 prds/setup-domain-task.md
 setup-off-Google-GitHub.md
+
+# skills.sh (npx skills) installs stay local
+skills-lock.json
+.skill-lock.json
